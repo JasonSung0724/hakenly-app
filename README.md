@@ -26,15 +26,37 @@ Hire agents and give each a role: developer, architect, QA, DevOps, security. Ev
 
 ![Agents](screenshots/agents.png)
 
-### Tasks are the axis
+### Every task in one place
 
-A task can be code, a message to answer or a ticket to triage. Give it to an agent and it moves through your workflow — requirements, build, review, test — handing itself to the next role when a step is done.
+A task can be code, a message to answer or a ticket to triage. Today shows what is due, what is waiting on you and what your agents did while you were away. Projects and repos are optional context, not the starting point.
 
-![A task](screenshots/task.png)
+![Today](screenshots/today.png)
+
+### Assign it to whoever fits
+
+Pick the agent, the folder and how much it may do without asking. Two agents in the same repo? Give one its own copy so they don't trip over each other.
+
+<img src="screenshots/assign.png" alt="Starting a session" width="420">
+
+### A workflow that hands work on
+
+Define your steps once — requirements, build, release check, security review, test, your review — and give each an owner: a role, or you. When an agent finishes its step, the task moves on and the next role picks it up with a written handoff. Any step can send it back.
+
+![Workflows](screenshots/workflows.png)
+
+![A task moving through its workflow](screenshots/task.png)
+
+### Prompts you manage, not paste
+
+Each role has a playbook: what it owns, what it does, what it leaves to others. Add skills and connections per role, and a team prompt every agent reads. Change it once and every new session follows it.
+
+![Roles](screenshots/roles.png)
 
 ### A manager you can talk to
 
-Tell the manager what you want in plain words. It turns that into tasks, gives each to the right agent, follows up and reports back. Reach it from Telegram, Slack or Discord when you are away from your Mac, and the answer comes back there.
+Tell the manager what you want in plain words. It turns that into tasks, gives each to the right agent, follows up and reports back.
+
+Away from your Mac? Message it through your own Telegram, Slack or Discord bot. It wakes up, does the work, and when the agent it asked is finished, the result comes back to the same chat. Only the chat you paired can reach it; everyone else is ignored.
 
 ### Know what needs you
 
