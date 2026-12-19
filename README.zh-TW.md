@@ -14,7 +14,7 @@
 
 > 第一個公開版本即將推出。追蹤這個 repo 的 Releases 就會收到通知。
 
-打開 `.dmg`，把 Hakenly 拖進「應用程式」，打開就能用。不用註冊、不用帳號，之後會自動更新。
+打開 `.dmg`，把 Hakenly 拖進「應用程式」，打開就能用。不用註冊、不用帳號。
 
 你需要先安裝並登入 [Claude Code](https://claude.com/claude-code) 或 [Codex](https://developers.openai.com/codex)——Hakenly 用的是你自己的訂閱。
 

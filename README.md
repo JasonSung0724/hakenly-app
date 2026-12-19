@@ -14,7 +14,7 @@ You already have Claude Code or Codex. Hakenly gives them names, roles and a pla
 
 > The first public build is on its way. Watch this repo's releases to hear when it lands.
 
-Open the `.dmg`, drag Hakenly to Applications, open it. No account, no sign-up. It updates itself.
+Open the `.dmg`, drag Hakenly to Applications, open it. No account, no sign-up.
 
 You need [Claude Code](https://claude.com/claude-code) or [Codex](https://developers.openai.com/codex) installed and signed in — Hakenly runs them with your own subscription.
 
