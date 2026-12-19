@@ -6,6 +6,10 @@ You already have Claude Code or Codex. Hakenly gives them names, roles and a pla
 
 [繁體中文](README.zh-TW.md)
 
+[![Watch the 40-second demo](media/demo-poster.png)](media/hakenly-demo.mp4)
+
+**[▶ Watch the 40-second demo](media/hakenly-demo.mp4)**
+
 ![Overview](screenshots/overview.png)
 
 ## Download

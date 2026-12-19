@@ -6,6 +6,10 @@
 
 [English](README.md)
 
+[![觀看 40 秒示範影片](media/demo-poster.png)](media/hakenly-demo.mp4)
+
+**[▶ 觀看 40 秒示範影片](media/hakenly-demo.mp4)**
+
 ![總覽](screenshots/overview.png)
 
 ## 下載
